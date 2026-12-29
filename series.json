@@ -1,0 +1,62 @@
+[
+  {
+    "paper": "I",
+    "title": "The Return of Magic",
+    "question": "What becomes possible?",
+    "directory": "the-return-of-magic-causal-compression",
+    "scope": "Theory and protocol",
+    "entry": "paper/main.tex",
+    "status": "Existing theory and protocol manuscript. Instrument-level checks only.",
+    "revision": "ad488b8be120009a05f02c48918c64351afaf7f9"
+  },
+  {
+    "paper": "II",
+    "title": "The Education of Wizards",
+    "question": "How do we learn to see?",
+    "directory": "the-education-of-wizards",
+    "scope": "OND-010–018",
+    "entry": "paper/README.md",
+    "status": "Frozen through OND-018. FR and VQC companions remain eligible through 018. The December 31 target is pending the full manuscript and evidence review.",
+    "revision": "e0d4cbaee975736d3cb22fba28da6620454f86fb"
+  },
+  {
+    "paper": "III",
+    "title": "The Discovery of Wizards",
+    "question": "How do we recognize those who have learned to see?",
+    "directory": "the-discovery-of-wizards",
+    "scope": "OND-019–027",
+    "entry": "paper/README.md",
+    "status": "Approved cutoff through OND-027. Preserve the failed attribution hypotheses. The later OND-056 extension stays outside the empirical boundary.",
+    "revision": "8c6ff2a33ee345880b1530407bfdda8efd36cf39"
+  },
+  {
+    "paper": "IV",
+    "title": "The Fellowship of Wizards",
+    "question": "How do we make it safe to share what we see?",
+    "directory": "the-fellowship-of-wizards",
+    "scope": "OND-028–041",
+    "entry": "paper/README.md",
+    "status": "OND-028 opens the study of voluntary participation. OND-041 closes it with surprise.",
+    "revision": "9cff84976d0c6659e1de4b0de373c5a1ab63e34e"
+  },
+  {
+    "paper": "V",
+    "title": "The Invention of Magic",
+    "question": "How do discoveries make subsequent discoveries possible?",
+    "directory": "the-invention-of-magic",
+    "scope": "OND-042–049",
+    "entry": "paper/README.md",
+    "status": "OND-042 through the proposed OND-049 closing experiment. Retain the original denominators in the school example.",
+    "revision": "f8150863766c162b51bad49972513122d64f36a2"
+  },
+  {
+    "paper": "VI",
+    "title": "The Keepers of Magic",
+    "question": "What must survive when the work disappears?",
+    "directory": "the-keepers-of-magic",
+    "scope": "OND-050–061",
+    "entry": "paper/README.md",
+    "status": "The author froze the scope through OND-061 and selected it as the closing experiment. The new option-value comparison remains exploratory.",
+    "revision": "09cd5b61bb1ff19fbd19915d98680efd4976eb06"
+  }
+]
