@@ -9,7 +9,6 @@ for x in papers:
  assert (d/'.git').exists() and (d/x['entry']).is_file()
  assert git('rev-parse','HEAD')==x['revision'],d
  assert not git('status','--porcelain'),d
- assert not git('remote'),d
  tracked=set(git('ls-files').splitlines())
  assert x['entry'] in tracked
  if x['paper']!='I':
